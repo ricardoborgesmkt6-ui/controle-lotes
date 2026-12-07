@@ -97,3 +97,4 @@ table.tb tr:nth-child(odd) td{background:#F5F6F8}
 .toc .th{width:34mm;height:16mm;flex:none}
 
 .hero.baked::before{display:none}
+.nh{hyphens:manual;-webkit-hyphens:manual;white-space:nowrap}
